@@ -1,8 +1,19 @@
-# React + Vite
+# Mininako Landing Page
+1. Install dependencies:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
 
-Currently, two official plugins are available:
+   > Use the `--legacy-peer-deps` flag, if you face issues while installing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. Start the development server:
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+Note: Project ini sudah saya bikin lama, karena waktu yang tidak memungkinkan untuk menyelesaikan 3 soal dalam waktu yang singkat kalau bikin dari scratch
